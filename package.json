@@ -1,0 +1,13 @@
+{
+  "name": "library-api",
+  "version": "1.0.0",
+  "description": "Library API for MERN stack case study",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "dependencies": {
+    "body-parser": "^2.2.0",
+    "express": "^4.21.2"
+  }
+}
